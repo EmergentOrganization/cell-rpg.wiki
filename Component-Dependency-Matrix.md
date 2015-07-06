@@ -1,17 +1,15 @@
-      |Bullet|Dialog|Graphics|Movement|Physics|Sprite|Weapon|
-------|:----:|:----:|:------:|:------:|:-----:|:----:|:----:|
-Bullet|  X   |      |        |    R   |       |      |      |
-Dialog|      |  X   |        |        |       |      |      |
-Graphics|    |      |  X     |    R   |       |  RE  |      |
-Movement|    |      |        |  X     |       |      |      |
-Physics|     |      |        |    R   |  X    |      |      |
-Sprite|      |      |        |    R   |       |  X   |      |
-Weapon|      |      |        |    R   |       |      |  X   |
+Read as row depends on column (i.e. read across the column to find dependencies for each component).
+
+            |Bullet|Dialog|Graphics|Movement|Physics|Sprite|Weapon|
+------------|:----:|:----:|:------:|:------:|:-----:|:----:|:----:|
+**Bullet**  |  -   |      |        |    R   |       |      |      |
+**Dialog**  |      |  -   |        |        |       |      |      |
+**Graphics**|      |      |  -     |    R   |       |  RE  |      |
+**Movement**|      |      |        |  -     |       |      |      |
+**Physics** |      |      |        |    R   |  -    |      |      |
+**Sprite**  |      |      |        |    R   |       |  -   |      |
+**Weapon**  |      |      |        |    R   |       |      |  -   |
 
 **LEGEND**:
-* Column-only: C
-* Row-only: R
-* Class Extends: E
-    * Column-Extends: CE
-    * Row-Extends: RE
-* Both: X
+* R : requires
+* E : Class Extends 
