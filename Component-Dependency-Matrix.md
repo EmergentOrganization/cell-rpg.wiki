@@ -2,7 +2,7 @@
 ------|:----:|:----:|:------:|:------:|:-----:|:----:|:----:|
 Bullet|  X   |      |        |    R   |       |      |      |
 Dialog|      |  X   |        |        |       |      |      |
-Graphics|    |      |  X     |    R   |       |  E   |      |
+Graphics|    |      |  X     |    R   |       |  RE  |      |
 Movement|    |      |        |  X     |       |      |      |
 Physics|     |      |        |    R   |  X    |      |      |
 Sprite|      |      |        |    R   |       |  X   |      |
@@ -12,4 +12,6 @@ Weapon|      |      |        |    R   |       |      |  X   |
 * Column-only: C
 * Row-only: R
 * Class Extends: E
+    * Column-Extends: CE
+    * Row-Extends: RE
 * Both: X
