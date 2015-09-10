@@ -1,0 +1,2 @@
+* Sentient races must have limited memory (through death, degeneration, insanity, or whatever) of < 100,000 cycles
+* known (or speculative) history must not extend beyond -4.7M cycles = earliest date sentient life as we know it is believed to begin, set as the EPOCH from which all dates are calculated internally.
