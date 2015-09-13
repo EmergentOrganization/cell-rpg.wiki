@@ -11,8 +11,7 @@ additional steps needed to add collision physics to your entity:
         2. load your sprite
     4. outline collidable area
     5. save 
-2. entity needs it's own physics tag.
-    1. add one to the enum in /physics/Tag.java
+2. ensure your entity is using the appropriate physics tag from the enum in /physics/Tag.java
 
 # adding entities to the map editor
 additional steps to add your new entity to the map editor:
