@@ -2,7 +2,8 @@ Adding an entity to the game isn't quite as easy as just writing the class. Here
 
 # collide-able entities
 additional steps needed to add collision physics to your entity:
-1. new to have mesh drawn for them using the [box2d physics body editor](https://code.google.com/p/box2d-editor/)
+
+1. need to draw mesh for object using [box2d physics body editor](https://code.google.com/p/box2d-editor/)
     1. open physics body editor
     2. load /data/colliderProject
     3. add your new entity
@@ -10,8 +11,11 @@ additional steps needed to add collision physics to your entity:
         2. load your sprite
     4. outline collidable area
     5. save 
-2. entity needs it's own physics tag. add one to the enum in /physics/Tag.java
+2. entity needs it's own physics tag. 
+    1.add one to the enum in /physics/Tag.java
 
 # adding entities to the map editor
 additional steps to add your new entity to the map editor:
-1. add your entity to the list in \tools\mapeditor\ui\EntityList.java
+
+1. add your entity to the mapEditor UI panel
+    1. add entity to the list in \tools\mapeditor\ui\EntityList.java
