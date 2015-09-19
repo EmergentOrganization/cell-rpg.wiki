@@ -4,6 +4,7 @@
 * wasd to move camera
 * scroll to zoom
 * z/x zoom in/out
+* Del to delete
 
 # Usage
 
